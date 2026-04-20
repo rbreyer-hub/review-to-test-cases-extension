@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Review → Test Cases",
+  "version": "0.1.0",
+  "description": "Review a Linear ticket and its GitHub PR, then create QA test cases as Linear sub-issues labeled 'Test Case'.",
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": [
+    "https://linear.app/*",
+    "https://api.linear.app/*",
+    "https://api.github.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Review ticket → create test cases"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}

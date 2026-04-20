@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Review → Test Cases</h1>
+    <a href="#" id="openOptions">Settings</a>
+  </header>
+
+  <section id="needsConfig" class="hidden">
+    <p>Configure your API keys in <a href="#" id="openOptions2">Settings</a> first.</p>
+  </section>
+
+  <section id="main">
+    <label>
+      Linear ticket URL or ID
+      <input type="text" id="ticketInput" placeholder="ENG-1234 or https://linear.app/..." />
+    </label>
+    <label>
+      QA Assignee name
+      <input type="text" id="assigneeInput" placeholder="Jane Doe" />
+    </label>
+    <button id="generateBtn">Generate test cases</button>
+  </section>
+
+  <section id="status" class="hidden"></section>
+
+  <section id="draft" class="hidden">
+    <h2>Proposed test cases</h2>
+    <p class="muted">Review and edit. Uncheck any you don't want to create.</p>
+    <div id="draftList"></div>
+    <div class="actions">
+      <button id="createBtn">Create sub-issues</button>
+      <button id="regenBtn" class="secondary">Regenerate</button>
+    </div>
+  </section>
+
+  <section id="results" class="hidden">
+    <h2>Created</h2>
+    <ul id="resultList"></ul>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

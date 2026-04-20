@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Review → Test Cases settings</title>
+  <style>
+    body { width: 480px; }
+  </style>
+</head>
+<body>
+  <header><h1>Settings</h1></header>
+  <p class="muted">Keys are stored only in your browser (chrome.storage.local) and sent directly to each provider. Nothing is proxied.</p>
+
+  <label>
+    Linear API key
+    <input type="password" id="linearKey" placeholder="lin_api_..." />
+  </label>
+
+  <label>
+    GitHub token (optional — needed for private repo PRs)
+    <input type="password" id="githubKey" placeholder="ghp_... or github_pat_..." />
+  </label>
+
+  <label>
+    Anthropic API key
+    <input type="password" id="anthropicKey" placeholder="sk-ant-..." />
+  </label>
+
+  <label>
+    Claude model
+    <input type="text" id="model" value="claude-opus-4-7" />
+  </label>
+
+  <label>
+    Default QA Assignee name
+    <input type="text" id="defaultAssignee" placeholder="Jane Doe" />
+  </label>
+
+  <button id="saveBtn">Save</button>
+  <section id="status" class="hidden"></section>
+
+  <script src="options.js"></script>
+</body>
+</html>
